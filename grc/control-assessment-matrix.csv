@@ -1,0 +1,6 @@
+Control ID,Control Objective,Framework Reference,Assessment Question,Expected Evidence,Observed Evidence,Design Assessment,Operating Effectiveness,Gap or Observation,Risk ID,Recommendation,Owner,Status
+C-001,Secure communications,ISO/IEC 27001:2022 Annex A 8.24; NIST CSF PR.DS,Are communications protected using appropriate cryptographic protocols?,Approved TLS configuration and observed HTTPS behaviour,,,,,,,,
+C-002,Access control,ISO/IEC 27001:2022 Annex A 5.15; NIST CSF PR.AA,Are access permissions restricted to authorised users?,Access control policy and authorised test evidence,,,,,,,,
+C-003,Security logging,ISO/IEC 27001:2022 Annex A 8.15; NIST CSF DE.CM,Are relevant security events logged and monitored?,Logging standard and approved evidence of monitoring,,,,,,,,
+C-004,Vulnerability management,ISO/IEC 27001:2022 Annex A 8.8; NIST CSF ID.RA,Does the organisation identify, assess, prioritise and remediate technical vulnerabilities?,Vulnerability management procedure and remediation records,,,,,,,,
+C-005,Secure development,ISO/IEC 27001:2022 Annex A 8.25; NIST CSF PR.PS,Are secure development practices defined and applied?,Secure SDLC standard, code review and testing evidence,,,,,,,,
