@@ -80,7 +80,7 @@ Tool output is evidence, not proof by itself. Each finding must be manually vali
 
 This project uses a qualitative risk rating based on impact and likelihood. Ratings must be justified in the findings register. Where a recognised CVSS score is appropriate, the report should identify the CVSS version and vector and explain any assumptions.
 
-## 7. Deliverables
+## 7. GRC and assurance workstream\n\nThe project also links technical observations to governance, risk, and compliance activities. It includes a risk register, control assessment matrix, ISO/IEC 27001:2022 and NIST CSF 2.0 mapping, POPIA context where relevant, and a remediation/risk-treatment tracker. Framework mapping does not constitute a compliance audit or certification. Control ratings require evidence.\n\n## 8. Deliverables
 
 - Defined scope and authorisation record.
 - Assessment methodology and limitations.
@@ -89,10 +89,10 @@ This project uses a qualitative risk rating based on impact and likelihood. Rati
 - Prioritised remediation plan.
 - Final vulnerability assessment report (PDF).
 
-## 8. Responsible disclosure and safety
+## 9. Responsible disclosure and safety
 
 This project is limited to systems and activities that are explicitly authorised. It will not attempt exploitation, credential attacks, denial of service, destructive testing, data extraction, or access to non-public information. Do not publish secrets, personal information, tokens, session identifiers, or sensitive customer data.
 
 ---
 
-**Current status:** Project scaffold created. Scope and target policy review pending. No testing has been conducted.
+**Current status:** Project and GRC templates created. Scope and target policy review pending. No testing has been conducted and no findings have been confirmed.
